@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "99065748793",
+    "project_id": "ingredientscannera",
+    "storage_bucket": "ingredientscannera.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:99065748793:android:d8d147f8167b7e76765ce8",
+        "android_client_info": {
+          "package_name": "com.abrarsardar.IngredientScanner"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "99065748793-ovu1msku0vqh5g8bf3s31eeq39tlop1u.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.abrarsardar.IngredientScanner",
+            "certificate_hash": "496b782e724af0889e23a1524c7c7217b0e8767c"
+          }
+        },
+        {
+          "client_id": "99065748793-vqfikf2pngsfimnmmt9j01945ko50pi8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAYhnKnWACHlOPgV-XWidJLxsspub3mCss"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "99065748793-vqfikf2pngsfimnmmt9j01945ko50pi8.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
